@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Rəsmi sənədləşmədən: HTML teqində .dark klası olanda dark:* stillərini aktiv et */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Figmadakı dizayna uyğun rəng tokenlərimiz */
+  --color-dark-bg: #0B0B0B;
+  --color-light-bg: #FFFFFF;
+  --color-brand-purple: #7443ff;
+  --color-accent-green: #22C55E; /* Statistika və vurğulardakı yaşıl rəng */
+}
+
+/* Səhifə keçidləri yumşaq olsun deyə qlobal keçid effekti */
+html {
+  transition: background-color 0.3s ease, color 0.3s eas
+}
